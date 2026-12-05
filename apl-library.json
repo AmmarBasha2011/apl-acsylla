@@ -1,0 +1,20 @@
+{
+  "name": "acsylla",
+  "package": "acsylla",
+  "version": "1.0.0",
+  "title": "مكتبة acsylla — مكتبة acsylla للغة APL للغة APL",
+  "description": "مكتبة acsylla للغة APL. كلمات عربية للغة APL تلف حزمة acsylla.",
+  "entry": "acsylla_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acsylla"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acsylla"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acsylla"
+}
