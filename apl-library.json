@@ -3,7 +3,7 @@
  "package": "acsylla",
  "version": "1.0.0",
  "title": "مكتبة acsylla للغة APL",
- "description": "مكتبة acsylla للغة APL. كلمات عربية للغة APL تلف حزمة acsylla.",
+ "description": "عميل غير متزامن لقواعد Cassandra وScyllaDB بأسماء عربية: الاستعلامات، والدفعات، وتجميع النتائج.",
  "entry": "acsylla_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
